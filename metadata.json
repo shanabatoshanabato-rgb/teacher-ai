@@ -1,0 +1,7 @@
+{
+  "name": "Teacher AI",
+  "description": "A futuristic, multilingual educational AI platform powered by Puter AI, SerpAPI, ElevenLabs, and NanoBananaAPI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
